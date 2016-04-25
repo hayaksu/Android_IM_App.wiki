@@ -1,0 +1,2 @@
+INSTANT MESSAGE
+In-app instant messaging adds a key social layer to your app that better connects your users to each other and to you for increased engagement and superior customer support. Like WhatsApp, WeChat, and Facebook Messenger, you can add an instant messaging service without the complexity. Pay as you go. No additional monthly fees. No commitments.

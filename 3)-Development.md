@@ -5,7 +5,7 @@ In order to use this application and improve it, kindly consider these requireme
 
 - Two Android devices (or emulators) for testing
 - Android Studio (download at https://developer.android.com/sdk/installing/studio.html)
-Andoid API 19
+- Andoid API 19
 - Some coding experience (preferably Java)
 - Account in Sinch https://www.sinch.com/ 
 - Account in Parse https://parse.com/

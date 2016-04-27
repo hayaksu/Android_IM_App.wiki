@@ -12,3 +12,10 @@ The detection process is based on Textmining approach:
 - Use Apriori Algorithm to infer Association Rules.
 - Save the association rules (text patterns) in Parse DB.
 
+
+**The following figures illustrates Application architecture in both training and testing phases**
+
+
+[[https://github.com/hayaksu/Android_IM_App/blob/master/wiki-figures/training.png]]
+
+[[https://github.com/hayaksu/Android_IM_App/blob/master/wiki-figures/testing.png]]

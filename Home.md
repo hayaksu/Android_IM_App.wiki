@@ -15,10 +15,8 @@ However, We have improved the application by adding Arabic spam message detectio
 
 The application will alert the user for any upcoming spam message.
 
-Project Goals:
 
-## Project Objectives:
-
+### Project Objectives:
 - Build Android Instant Message application.
 - Integrated with Spam detector.
 - Using text mining and association rules.

@@ -1,6 +1,6 @@
 
 The detection process is based on Textmining approach:
--
+
 
 **Text Manipulation**
 - Collect real spam messages from IM

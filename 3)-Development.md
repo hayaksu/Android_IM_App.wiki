@@ -14,7 +14,7 @@ In order to use this application and improve it, kindly consider these requireme
 Please check the tutorial mentioned in Home page for more details about building Android IM using Sinch SDK and Parse cloud.
 
 Our improvements are in:
-- TectMining folder
+- TextMining folder
 - Apriori.java
 - MessageActivity.java
 - MyApplication.java

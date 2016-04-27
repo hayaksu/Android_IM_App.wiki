@@ -10,8 +10,8 @@ In order to use this application and improve it, kindly consider these requireme
 - Account in Sinch https://www.sinch.com/ 
 - Account in Parse https://parse.com/
 
-
-Please check the tutorial mentioned in Home page for more details about building Android IM using Sinch SDK and Parse cloud.
+**Where to start?**
+Please check the tutorial mentioned in Home page for more details about building Android IM using Sinch SDK and Parse cloud. 
 
 Our improvements are in:
 - TextMining folder

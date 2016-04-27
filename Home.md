@@ -17,7 +17,7 @@ The application will alert the user for any upcoming spam message.
 
 Project Goals:
 
-## Proposed Solution:
+## Project Objectives:
 
 - Build Android Instant Message application.
 - Integrated with Spam detector.
